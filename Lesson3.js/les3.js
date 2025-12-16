@@ -1,1 +1,1 @@
-console.log('а')
+console.log('тест')
